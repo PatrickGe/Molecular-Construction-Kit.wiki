@@ -1,1 +1,3 @@
-This page of the Wiki explains the structure of the Molecular Construction Kit. The development took place in Unity according to the following sketch.
+# Structure sketch
+
+![](https://github.com/PatrickGe/Molecular-Construction-Kit/blob/master/InfoData/Molecular%20Consturciton%20Kit%20Plan.jpg)

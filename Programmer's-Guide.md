@@ -3,7 +3,7 @@ In order to work on the Molecular Construction Kit, some basic requirements are 
 The program runs under the [Unity Version 2018.3.12f1](https://unity3d.com/de/unity/whats-new/2018.3.12), additionally the current version of [SteamVR](https://store.steampowered.com/app/250820/SteamVR/?l=german) is required. The hardware is a HTC Vive headset with VIVE controllers and the VIVE base stations to track the headset and the movements in the room. An [HTC Vive Pro](https://www.vive.com/de/product/#pro%20series) or better is recommended to avoid compatibility issues.
 These requirements are sufficient to use the program. 
 
-To open or edit the program code, [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/de/vs/) or newer is also required
+To open or edit the program code, [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/de/vs/) or newer is also required.
 
 # Structure
 
